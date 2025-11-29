@@ -1,0 +1,4 @@
+Today's practice:
+- Created directories
+- Changed ownership and group access
+- Applied 770 permissions
